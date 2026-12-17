@@ -7,7 +7,7 @@ orphan branch of the same repository, so only people who can read the repo can s
 It is an agent skill (Claude Code, Cursor, Codex) with a TypeScript CLI that humans and CI can run
 directly.
 
-Site: [skills.muratalpay.me/ui-diff](https://skills.muratalpay.me/ui-diff).
+This fork preserves Murat Alpay’s MIT-licensed ui-diff 2.1.0. See the [source and license history](PROVENANCE.md).
 
 <p align="center">
   <img src="docs/example/compare/home__mobile__light__focus-1.png" alt="ui-diff composite of the mobile home page: before, after and a highlighted diff of a primary button a few pixels larger, with rounder corners, and the link beside it shifted right" width="900">
@@ -36,7 +36,7 @@ You need git and Node.js 20.10+. On Windows, use WSL2. The GitHub CLI (`gh auth 
 needed to publish: `ui-diff publish` and `--pr <number>`, which reads the pull request from GitHub.
 
 ```bash
-git clone https://github.com/imuratalpay/ui-diff.git ~/src/ui-diff
+git clone https://github.com/alexaka1/ui-diff.git ~/src/ui-diff
 ~/src/ui-diff/install.sh --claude                   # Claude Code; Cursor reads it too. --codex for Codex
 alias ui-diff='node ~/src/ui-diff/skills/ui-diff/bin/ui-diff.mjs'
 
@@ -130,7 +130,7 @@ can end up with different versions. A lockfile that lists no packages installs n
 example CI workflow stops with an error when the app has a `package.json` but no lockfile.
 
 ```bash
-git clone https://github.com/imuratalpay/ui-diff.git ~/src/ui-diff
+git clone https://github.com/alexaka1/ui-diff.git ~/src/ui-diff
 cd ~/src/ui-diff
 ```
 
